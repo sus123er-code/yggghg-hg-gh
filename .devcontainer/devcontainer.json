@@ -1,0 +1,17 @@
+{
+  "name": "yggghg-hg-gh Dev Container",
+  "dockerComposeFile": ["docker-compose.yml"],
+  "service": "app",
+  "workspaceFolder": "/workspaces/yggghg-hg-gh",
+  "shutdownAction": "stopCompose",
+  "extensions": [
+    "ms-dotnettools.csharp",
+    "ms-mssql.mssql",
+    "ms-vscode.vscode-typescript-next"
+  ],
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "editor.formatOnSave": true
+  },
+  "postCreateCommand": "dotnet --info"
+}
